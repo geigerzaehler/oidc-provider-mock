@@ -96,6 +96,8 @@ python_classes = ""
 filterwarnings = [
   "error",
   "ignore:Cannot resolve forward reference 'Response':typeguard.TypeHintWarning",
+  # pytest-playwright 0.10.0 defines `base_url` as an instance method. Remove once fixed upstream.
+  "ignore:Session-scoped fixtures defined as instance methods are deprecated:pytest.PytestRemovedIn10Warning",
 ]
 markers = [
   "provider_config", # Configure provider with certain options
