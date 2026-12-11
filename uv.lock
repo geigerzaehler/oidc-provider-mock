@@ -781,7 +781,7 @@ wheels = [
 
 [[package]]
 name = "inline-snapshot"
-version = "0.36.2"
+version = "0.37.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asttokens" },
@@ -790,9 +790,9 @@ dependencies = [
     { name = "rich" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3a/de/eb3d06a644732d3a6e390a249780be132d535d5c850a1598681e48d8b8a3/inline_snapshot-0.36.2.tar.gz", hash = "sha256:fb30d99a915a768d1c46ab5b7576b7ee2a8d60eb31063a14ada305c05bb5ffc8", size = 2570804, upload-time = "2026-11-09T06:55:41.617Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/32/05/89ad61db11e66d8d0b653f16e6d12831ade345b35aeb5b2e816ca245615b/inline_snapshot-0.37.1.tar.gz", hash = "sha256:3d6100f967b5004d7969ca455abeeb1e86c24cded1aa3767a01537e4df1b75e0", size = 2573961, upload-time = "2026-12-06T20:11:16.651Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b4/c3/acde9e9d26ec0b529ae77543a1e8fa1816ff601618a34a27c35cd7c81b1b/inline_snapshot-0.36.2-py3-none-any.whl", hash = "sha256:2c7980bee5149ecfffae3fea2e6670e56d0cd94fa975e7bd8517c4c984ce6e5c", size = 101459, upload-time = "2026-11-09T06:55:40.165Z" },
+    { url = "https://files.pythonhosted.org/packages/ab/87/a01ed9cacead3dafb4703c3d27836fafae9474f86f2ce2c1d8710f881521/inline_snapshot-0.37.1-py3-none-any.whl", hash = "sha256:c542ee3898af20dc2fbccaa20f35d40739a2ddad54af221f2df7d039b09fc4de", size = 105660, upload-time = "2026-12-06T20:11:15.385Z" },
 ]
 
 [[package]]
@@ -1118,7 +1118,7 @@ dev = [
     { name = "flask-oidc", specifier = "~=2.4" },
     { name = "freezegun", specifier = "~=1.5" },
     { name = "httpx", specifier = "~=0.29.0" },
-    { name = "inline-snapshot", specifier = "~=0.36.0" },
+    { name = "inline-snapshot", specifier = "~=0.37.1" },
     { name = "ipython", specifier = "~=9.10" },
     { name = "myst-parser", specifier = "~=5.0" },
     { name = "pyright", specifier = "==1.1.414" },
