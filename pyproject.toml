@@ -65,7 +65,7 @@ dev = [
   "pytest-randomly~=5.0",
   "pytest-watcher~=0.6.3",
   "pytest~=9.1",
-  "ruff==0.17.4",
+  "ruff==0.17.7",
   "shibuya~=2026.1",
   "sphinx-autobuild~=2025.8",
   "sphinx~=9.1",
@@ -123,7 +123,7 @@ extend-select = [
   "PIE",
   "B",
   "SIM",
-  "TCH",
+  "TC",
   "T20",
   "RUF",
   "C4",   # List comprehension
@@ -136,7 +136,7 @@ ignore = [
   # contextlib.suppress() is less explicit
   "suppressible-exception",
   # ternary is often less readable
-  "if-else-block-instead-of-if-exp",
+  "if-else-assignment-to-same-variable",
   # Ignore ambigious unicode characters
   "ambiguous-unicode-character-string",
   "ambiguous-unicode-character-docstring",
